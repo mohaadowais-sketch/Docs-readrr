@@ -1,0 +1,8 @@
+Artificial Intelligence is the field of building computer systems that perform tasks requiring human-like intelligence.
+An intelligent agent perceives its environment through sensors and acts upon the environment through actuators.
+A knowledge base stores facts and rules that an AI system can use for reasoning.
+A rule-based system applies IF-THEN rules to known facts to derive conclusions.
+Breadth-First Search explores nodes level by level using a queue.
+Depth-First Search explores one branch deeply before backtracking and uses a stack or recursion.
+A heuristic is an estimate that helps a search algorithm choose promising states.
+A-star search evaluates a node using f(n) = g(n) + h(n), where g(n) is the path cost and h(n) is the estimated remaining cost.
